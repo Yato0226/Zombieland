@@ -27,7 +27,7 @@
   <incompatibleWith>
     <li>Multiplayer</li>
   </incompatibleWith>
-  <packageId>brrainz.zombieland</packageId>
+  <packageId>yato0226.zombieland</packageId>
   <modVersion>4.4.7.0</modVersion>
   <steamAppId>928376710</steamAppId>
   <description>Independent fork maintained by Louize (Yato0226), based on the original Zombieland by Andreas Pardeike. Report fork-specific issues at https://github.com/Yato0226/Zombieland/issues
