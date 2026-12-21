@@ -1,9 +1,10 @@
 ﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Manifest>
-  <identifier>net.pardeike.rimworld.mod.zombieland</identifier>
+  <identifier>net.yato0226.rimworld.mod.zombieland</identifier>
   <version>4.4.7.0</version>
   <targetVersions>
-    <li>1.4.0</li>
+    <li>1.6</li>
+    <li>1.7</li>
   </targetVersions>
   <dependencies>
   </dependencies>
@@ -17,7 +18,9 @@
     <li>ceteam.combatextended</li>
     <li>kentington.saveourship2</li>
     <li>petetimessix.simplesidearms</li>
+    <li>fxz.glitterworlddestroyer.mk5</li>
+    <li>mrhydralisk.layeredatmosphereorbit</li>
   </loadAfter>
-  <manifestUri>https://raw.githubusercontent.com/pardeike/Zombieland/latest/About/Manifest.xml</manifestUri>
-  <downloadUri>https://github.com/pardeike/Zombieland/releases/latest</downloadUri>
+  <manifestUri>https://raw.githubusercontent.com/Yato0226/Zombieland/master/About/Manifest.xml</manifestUri>
+  <downloadUri>https://github.com/Yato0226/Zombieland/releases/latest</downloadUri>
 </Manifest>

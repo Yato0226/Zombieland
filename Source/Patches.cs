@@ -5522,7 +5522,7 @@ return list;
 				{
 					if (Current.ProgramState == ProgramState.Playing)
 					{
-						var item = new ListableOption_WebLink("Brrainz", "http://patreon.com/pardeike", Tools.GetMenuIcon());
+						var item = new ListableOption_WebLink("Original author (Pardeike)", "http://patreon.com/pardeike", Tools.GetMenuIcon());
 						optList.Add(item);
 					}
 					return OptionListingUtility.DrawOptionListing(rect, optList);
