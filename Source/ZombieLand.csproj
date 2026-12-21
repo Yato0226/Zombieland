@@ -14,9 +14,9 @@
 		<FileVersion>$(ModVersion)</FileVersion>
 		<PackageVersion>$(ModVersion)</PackageVersion>
 		<InformationalVersion>$(ModVersion)</InformationalVersion>
-		<Company>Brrainz</Company>
-		<Authors>Andreas Pardeike</Authors>
-		<Copyright>Copyright Andreas Pardeike</Copyright>
+		<Company>Yato0226</Company>
+		<Authors>Andreas Pardeike (original), Louize (fork modifications)</Authors>
+		<Copyright>Copyright (c) 2017 Andreas Pardeike; Copyright (c) 2026 Louize (fork modifications)</Copyright>
 		<PackageProjectUrl>$(Repository)</PackageProjectUrl>
 		<RepositoryUrl>$(Repository)</RepositoryUrl>
 		<Product>$(ModName)</Product>
