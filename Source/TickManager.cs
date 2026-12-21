@@ -289,7 +289,7 @@ namespace ZombieLand
 				allZombiesCached = allZombiesCached.Where(zombie => zombie != null && zombie.Spawned && zombie.Dead == false).ToHashSet();
 
 				allZombieCorpses ??= new List<ZombieCorpse>();
-				allZombieCorpses = allZombieCorpses.Where(corpse => corpse.DestroyedOrNull() == false && corpse.Spawned).ToList();
+				allZombieCorpses = allZombieCorpses.Where(corpse => corpse != null && corpse.DestroyedOrNull() == false && corpse.Spawned).ToList();
 
 				runZombiesForNewIncident = true;
 				explosions ??= new List<IntVec3>();

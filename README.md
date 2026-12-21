@@ -1,7 +1,8 @@
 # Zombieland Mod (RimWorld)
 
-# Updated for RimWorld 1.6!
-# Still in testing so use at your own risk!
+> **Independent fork.** This is [Yato0226's fork](https://github.com/Yato0226/Zombieland) of [pardeike/Zombieland](https://github.com/pardeike/Zombieland). It is maintained separately and is not affiliated with or supported by the original author. Report issues introduced here at [the fork's issue tracker](https://github.com/Yato0226/Zombieland/issues); report upstream problems to the original project.
+
+Supports RimWorld 1.6 and 1.7. Still in testing so use at your own risk!
 
 ## About
 Do you like The Walking Dead? Are you afraid of The Undead? Good. Because this mod will give you the Heebie-jeebies!
@@ -291,7 +292,7 @@ Infections are quite fatal. Once a colonist is terminal infected and the affecte
 
 Zombieland is a huge and complex mod. It is designed to showcase Harmony, the patch library that powers most Unity game mods. A lot of areas are carefully manipulated but conflicts are impossible to prevent. Especially badly written mods conflict easily with Zombieland. So if no zombies spawn or you cannot treat infected wounds or any other unusual outcome, try playing with Zombieland alone to see if this is a specific bug in the mod or just an incompatibility.
 
-Zombieland seems to work best when put at the end of the mod list but you may have to try other positions or mod combinations. Please do not ask me to find the conflict for you because I don't have the knowledge nor the time to test Zombieland with all the mods out there. As a rule of thumb, I also do not adapt Zombieland to specific mods unless the mod is very popular and I can establish some sort of cooperation with the other mod author.
+Zombieland seems to work best when put at the end of the mod list but you may have to try other positions or mod combinations. The original author does not investigate third-party conflicts or adapt the mod to specific mods; that policy still applies upstream. For conflicts caused by changes in this fork, use [the fork's issue tracker](https://github.com/Yato0226/Zombieland/issues).
 
 **Existing games**
 
@@ -307,13 +308,12 @@ Zombieland is compatible with Combat Extended. From time to time there might be 
 
 ## License
 
-Free. As in free beer. Copy, learn and be respectful.
+MIT — see [LICENSE](LICENSE) for the full text. Original work copyright (c) 2017 Andreas Pardeike; changes in this fork copyright (c) 2026 Louize (Yato0226). The upstream copyright and permission notices are preserved.
 
 Powered by [Harmony Patch Library](https://github.com/pardeike/Harmony)
 
 ## Contact
 
-Andreas Pardeike  
-Email: andreas@pardeike.net  
-Steam: pardeike  
-Twitter: @pardeike
+For this fork: [open an issue](https://github.com/Yato0226/Zombieland/issues) or use the [GitHub repository](https://github.com/Yato0226/Zombieland).
+
+The original mod is by Andreas Pardeike (email: andreas@pardeike.net, Steam: pardeike, Twitter: @pardeike). Contact him about the upstream project, not this fork.

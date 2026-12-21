@@ -17,8 +17,11 @@ namespace ZombieLand
 		{
 			base.SpawnSetup(map, respawningAfterLoad);
 
-			InnerPawn.Rotation = Rot4.Random;
-			this.SetForbidden(false, false);
+			if (InnerPawn != null)
+			{
+				InnerPawn.Rotation = Rot4.Random;
+				this.SetForbidden(false, false);
+			}
 
 			GetComps<CompRottable>()
 				.Select(comp => comp.props)
@@ -30,7 +33,7 @@ namespace ZombieLand
 					rotcomp.daysToDessicated = t;
 				});
 
-			var tickManager = map.GetComponent<TickManager>();
+			var tickManager = map?.GetComponent<TickManager>();
 			if (tickManager != null)
 			{ 
 				tickManager.allZombieCorpses ??= new List<ZombieCorpse>();
@@ -48,7 +51,7 @@ namespace ZombieLand
 					_ = tickManager.allZombieCorpses.Remove(this);
 				}
 			}
-			catch
+			catch (Exception)
 			{
 			}
 
@@ -59,7 +62,7 @@ namespace ZombieLand
 			{
 				base.Destroy(mode);
 			}
-			catch
+			catch (Exception)
 			{
 			}
 		}
