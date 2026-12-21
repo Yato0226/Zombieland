@@ -1,4 +1,4 @@
-# Zombieland Mod (RimWorld)
+# Zzombieland (RimWorld)
 
 > **Independent fork.** This is [Yato0226's fork](https://github.com/Yato0226/Zombieland) of [pardeike/Zombieland](https://github.com/pardeike/Zombieland). It is maintained separately and is not affiliated with or supported by the original author. Report issues introduced here at [the fork's issue tracker](https://github.com/Yato0226/Zombieland/issues); report upstream problems to the original project.
 
